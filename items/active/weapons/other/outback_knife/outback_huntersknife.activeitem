@@ -78,7 +78,8 @@
                 "aimAngle": 0,
                 "twoHanded": false,
                 "allowRotate": false,
-                "allowFlip": true
+                "allowFlip": true,
+                "noAimCompensation": true
             },
             "windup1": {
                 "duration": 0.2,
@@ -283,7 +284,8 @@
                 "aimAngle": 0,
                 "twoHanded": false,
                 "allowRotate": false,
-                "allowFlip": true
+                "allowFlip": true,
+                "noAimCompensation": true
             },
             "windup": {
                 "armRotation": -90,
@@ -302,7 +304,8 @@
 
                 "twoHanded": true,
                 "allowRotate": true,
-                "allowFlip": true
+                "allowFlip": true,
+                "noAimCompensation": true
             },
             "throw": {
                 "armRotation": 40,

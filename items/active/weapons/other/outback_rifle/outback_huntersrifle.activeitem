@@ -67,7 +67,8 @@
                 "backArmFrame": "swim.3",
                 "weaponOffset": [ 0.4, 0.15 ],
                 "allowRotate": true,
-                "allowFlip": true
+                "allowFlip": true,
+                "noAimCompensation": true
             },
             "fire": {
                 "duration": 0.3,
@@ -137,7 +138,8 @@
                 "backArmFrame": "swim.3",
                 "weaponOffset": [ 0.4, 0.15 ],
                 "allowRotate": true,
-                "allowFlip": true
+                "allowFlip": true,
+                "noAimCompensation": true
             },
             "windup":{
                 "armRotation": 30,
@@ -147,7 +149,8 @@
                 "twoHanded": true,
                 "weaponOffset": [ -1, -0.5 ],
                 "allowRotate": true,
-                "allowFlip": true
+                "allowFlip": true,
+				"noAimCompensation": true
             },
             "ready": {
                 "armRotation": 0,
@@ -157,7 +160,8 @@
                 "twoHanded": true,
                 "weaponOffset": [ -1, -0.5 ],
                 "allowRotate": true,
-                "allowFlip": true
+                "allowFlip": true,
+				"noAimCompensation": true
             },
             "swing": {
                 "duration": 0.2,
