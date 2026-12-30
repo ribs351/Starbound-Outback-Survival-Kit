@@ -105,7 +105,7 @@ function BayonetJab:swing(holdTimer)
       lungeVector[2] = lungeVector[2] + config.getParameter("lungeUpwardBoost", 10)
     end
     mcontroller.setVelocity(lungeVector)
-    status.setPersistentEffects("outback_bayonetLunge", {{stat = "activeMovementAbilities", amount = 1}})
+    status.setPersistentEffects("outback_bayonetLunge", {{stat = "activeMovementAbilities", amount = 1}, {stat = "invulnerable", amount = 1}})
   end
 
   self.weapon:setStance(self.stances.swing)
